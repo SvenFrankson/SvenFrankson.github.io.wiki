@@ -12,6 +12,8 @@ example : a UnityEngine.GameObject, its Transform, MeshFilter and MeshRenderer, 
 
 But it will then require some extensive MonoBehaviour rewritting, as BabylonJS's classes interfaces differ from Unity's classes interface.
 
+Hammurabi provides BabylonJS based classes sharing the same interfaces as Unitys, as well as a CSharp to Typescript converter to transpose Unity's MonoBehaviours.
+
 ## Reverso
 
 ## Somefin in the Way
